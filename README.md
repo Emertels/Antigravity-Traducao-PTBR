@@ -1,43 +1,11 @@
-## Versão atual: 1.7.0 — Antigravity 2.35.2 — 25/11/2026
+# 🌐 Antigravity — Tradução para Português do Brasil (PT-BR) 🇧🇷
 
-Compatibilidade 100% com o Google Antigravity 2.35.2. Solução definitiva para inicialização estável com todos os 541 assets nativos de runtime extraídos (incluindo `workers/shiki_worker.js`, `page_agent_bundle.js`, áudios e ícones). Varredura profunda com tradução integral da Paleta de Comandos (`Ctrl+Shift+P`, 48 comandos), drawer e barra do navegador de Downloads, controles de áudio/gravação e novos status de envio (*"Finalizando..."*, *"Finalizando transcrição..."*, *"Cancelar (Ctrl+D)"*), além de todas as opções de Configurações, totalizando 0 termos sem mapeamento na auditoria.
+[![Versão](https://img.shields.io/github/v/release/Emertels/Antigravity-Traducao-PTBR?label=Tradu%C3%A7%C3%A3o&style=for-the-badge&color=blue)](https://github.com/Emertels/Antigravity-Traducao-PTBR/releases)
+[![Idioma](https://img.shields.io/badge/Idioma-Portugu%C3%AAs%20(Brasil)-green?style=for-the-badge)](https://github.com/Emertels/Antigravity-Traducao-PTBR)
+[![Licença](https://img.shields.io/badge/Licen%C3%A7a-MIT-purple?style=for-the-badge)](LICENSE)
+[![Plataforma](https://img.shields.io/badge/Plataforma-Windows%20x64-0078D6?style=for-the-badge)](https://github.com/Emertels/Antigravity-Traducao-PTBR/releases)
 
-O pacote continua incluindo o instalador, o restaurador, o runtime Node.js portátil e os componentes do Visualizador Biomolecular (com suporte a `sidecar.json` e fallback de restauração original). O changelog desta versão registra as correções e os detalhes da distribuição.
-
-Baixe o ZIP portátil na página de Releases, extraia a pasta inteira e execute **Instalar-Traducao.bat**. Para voltar ao original da mesma versão, use **Restaurar-Original.bat**. O ZIP inclui runtime e licenças, com documentação e changelog disponíveis apenas no repositório e na descrição da release.
-
-Instalação, restauração e reinstalação foram conferidas na versão indicada, preservando os backups originais. Histórico detalhado: [CHANGELOG.md](CHANGELOG.md).
-
----
-
-# 🌐 Google Antigravity — Tradução para Português do Brasil (PT-BR) 🇧🇷
-### Versão de tradução 1.7.0 — Antigravity 2.35.2 — 25/11/2026
-Atualização completa para Antigravity 2.35.2: suporte oficial sem downgrade, tradução completa da Paleta de Comandos (`Ctrl+Shift+P`), controles do navegador e downloads, gravação de voz e status de envio, opções de configurações e preferências, e sistema de backup responsivo com reversão 100% limpa para o inglês de fábrica.
-Correção local de 19/10/2026: o tooltip do ícone de configurações do projeto agora é traduzido como “Configurações do projeto”; a ação dinâmica recebe o texto localizado diretamente.
-Localizados os textos das capturas e das descrições de plugins: visualizador biomolecular, Google Workspace, Firebase, Android CLI, Google Developer Knowledge, Google Cloud Developer, Google Maps Platform, Dart e Flutter, Data Agent Kit e Modern Web Guidance, além de limites, histórico, projetos, seletor de ambiente e ajuda jurídica. A revisão do texto copiado de Modern Web Guidance abrangeu 441 linhas e 5.016 palavras; 382 entradas de mapeamento foram acrescentadas ou ampliadas no catálogo desta revisão. Esse número conta mapeamentos, não palavras traduzidas. A compatibilidade estrutural do patch foi conferida no `app.asar` local 2.24.0; o frontend embarcado no pacote segue baseado em 2.23.0.
-
-### Revisão do console — 14/10/2026
-Lançadores CMD e scripts PowerShell exibem corretamente acentos e cedilhas. O bundle atualizado para o frontend do Antigravity 2.23.0 preserva o seletor e o modo Turbo durante a tradução.
-
-
-![Idioma](https://img.shields.io/badge/Idioma-Português%20(Brasil)-green?style=for-the-badge)
-
-Pacote portátil de localização PT-BR do **Google Antigravity Desktop** para Português do Brasil (pt-BR). Tradução profunda cobrindo tanto o núcleo do aplicativo Electron (modular ASAR de 4.5 MB) quanto a interface web gráfica (`web-bundle`), diálogos de permissão, configurações, comandos de agentes, bandeja do sistema e painel de conversas.
-
-<!-- antigravity-status -->
-- Versão 1.4.0 (18/10/2026): 382 entradas de mapeamento acrescentadas ou ampliadas nesta revisão, incluindo descrições e prompts de plugins e textos das capturas. Instalador/restaurador integrados ao sidecar biomolecular 1.3.0, com 39 substituições de interface, pré-teste de versão e hashes, backup próprio e restauração protegida contra atualizações diferentes. O sincronizador alcança o cache de marketplaces e o pacote ativo em `~/.gemini/config/plugins/science`, usando `plugin.json` para validar a versão e um backup próprio para cada origem. Após o pré-teste, os atalhos encerram à força os processos da interface do Antigravity, preservam `language_server.exe`, usam console UTF-8 e limpam os caches. O ZIP inclui Node.js 24.21.0 portátil para Windows x64, evitando exigir instalação de Node.js e com validação de hash da distribuição oficial. A interface traduz “just now”, `2m ago`, `27d ago` e formatos compactos de semanas, meses e anos, além dos rótulos do seletor de projeto e ambiente e “Notice”; o backup temporário `main.js.bak` foi removido e não é distribuído.
-- Revisão dos prints e auditoria de interface (13/10/2026): corrigidos Review, Nova guia, formulário de feedback, Política de revisão do plano, permissões globais, detalhamento de tokens, busca, Google Workspace, automação, plugin, WSL e Gemini 4 Argon. A auditoria analisou 834 candidatos e a varredura final não encontrou candidatos sem mapeamento. O observador acompanha alterações de texto/atributos em blocos incrementais por quadro; descrições truncadas recebem correspondência por prefixo. Crédito restaurado em Configurações → Versão, dentro do mesmo cartão da versão, com contorno cinza translúcido e texto turquesa #00adb5.
-- Em 14/10/2026, o usuário confirmou o teste da tradução no Antigravity 2.23.0 e informou que está funcionando.
-- Atualização de 14/10/2026: traduzidos Hide Whitespace Changes, Good Response, Bad Response, 6h ago e rótulos dinâmicos de linhas/itens adicionais; a proteção de editores foi restringida a seletores conhecidos para não ocultar rótulos de diff.
-- Ajuste de desempenho do tradutor DOM (14/10/2026): a leitura inicial e as alterações dinâmicas agora são processadas em pequenos blocos por quadro, reduzindo picos que podiam congelar a interface; editores permanecem excluídos.
-## Estado da atualização — 14/10/2026 · Antigravity 2.23.0
-
-- O frontend correspondente ao Antigravity 2.23.0 foi incorporado ao pacote a partir do cache local do aplicativo. O seletor exibe Solicitar revisão, Padrão, Verificado (prévia), Automático (prévia) e Turbo. Já haviam sido acrescentadas 4 traduções para Vetted/Auto (prévia) e suas descrições. Nesta revisão, foram aplicadas diretamente no frontend mais 4 strings: Solicitar revisão, Padrão, o placeholder de pesquisa (“Pesquisar abas, arquivos, plugins, subagentes, artefatos e tarefas...”) e seu nome acessível. As descrições e a visibilidade do Turbo permanecem preservadas.
-- A instalação oficial 2.23.0 não inclui `resources/web-bundle`; o instalador fornece essa pasta. O pacote agora usa o frontend carregado pela própria instalação 2.23.0, com a tabela de modos atual e Turbo preservado.
-- O pré-teste estrutural valida a tabela atual do seletor, os rótulos traduzidos Solicitar revisão e Padrão, o placeholder de busca em PT-BR, as descrições de Request Review, Default e Turbo, o identificador `AgentPermissionPreset.TURBO` e a presença do modo Turbo na lista visível. Se algum ponto faltar, a instalação para antes de fechar o aplicativo, alterar o Fuse, criar backups ou substituir arquivos. A verificação da versão 2.23.0 foi aprovada.
-- O pré-teste também valida o ponto de injeção de `dist/languageServer.js`; incompatibilidades são bloqueadas antes de modificar o app. Se uma falha inesperada ocorrer depois dessa validação, o instalador tenta restaurar os backups desta versão. Não há garantia para estruturas de versões futuras ainda não analisadas.
-- Instalador e restaurador validam primeiro caminhos do processo, registro e locais conhecidos; só quando nenhum candidato válido contém Antigravity.exe e `resources\app.asar` iniciam a busca profunda em unidades fixas e removíveis. A busca ignora pastas raiz do sistema e junctions, deduplica caminhos, mantém instalações distintas selecionáveis e não usa a barra sobreposta do PowerShell. Mantenha `Find-Installations.ps1` ao lado dos scripts.
-<!-- /antigravity-status -->
+Pacote portátil de tradução e localização completa do **Antigravity** para **Português do Brasil (`pt-BR`)**, desenvolvido por **Emerson Teles**. A localização abrange todo o núcleo Electron (`app.asar`), a interface gráfica web (`web-bundle`), diálogos de permissão, Paleta de Comandos (`Ctrl+Shift+P`), Customizações, Automações, menus nativos do Windows, bandeja do sistema e os painéis laterais integrados (**Swarm Board**, **Android Device Hub**, **Compose Preview** e **Visualizador Biomolecular Mol\***).
 
 ---
 
@@ -45,7 +13,7 @@ Pacote portátil de localização PT-BR do **Google Antigravity Desktop** para P
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=jZhrmjrK5p4" target="_blank">
-    <img src="https://img.youtube.com/vi/jZhrmjrK5p4/maxresdefault.jpg" alt="Vídeo Tutorial da Tradução Google Antigravity no YouTube" width="95%">
+    <img src="https://img.youtube.com/vi/jZhrmjrK5p4/maxresdefault.jpg" alt="Vídeo Tutorial da Tradução Antigravity no YouTube" width="95%">
   </a>
 </p>
 
@@ -68,28 +36,30 @@ Pacote portátil de localização PT-BR do **Google Antigravity Desktop** para P
 ---
 
 ## 📋 Índice
+
 1. [Sobre o Pacote](#-sobre-o-pacote)
-2. [Vídeo Tutorial & Demonstração](#-vídeo-tutorial--demonstração)
-3. [Demonstração Visual](#-demonstração-visual)
-4. [O que Foi Traduzido](#-o-que-foi-traduzido)
-5. [Estrutura da Pasta](#-estrutura-da-pasta)
-6. [Como Instalar](#-como-instalar-em-2-cliques)
-7. [Como Restaurar o Original de Fábrica](#-como-restaurar-o-original-de-fábrica)
-8. [Sistema de Backup Modular e Segurança](#-sistema-de-backup-modular-e-segurança)
-9. [Diretórios do Sistema](#-diretórios-no-computador)
-10. [Padrão de Terminologia Oficial](#-padrão-de-terminologia-oficial)
-11. [Créditos e Autoria](#-créditos-e-autoria)
+2. [O que Foi Traduzido](#-o-que-foi-traduzido)
+3. [Estrutura da Pasta](#-estrutura-da-pasta)
+4. [Como Instalar (em 2 cliques)](#-como-instalar-em-2-cliques)
+5. [Como Restaurar o Original de Fábrica](#-como-restaurar-o-original-de-fábrica)
+6. [Sistema de Backup Modular e Segurança](#-sistema-de-backup-modular-e-segurança)
+7. [Diretórios no Computador](#-diretórios-no-computador)
+8. [Padrão de Terminologia Oficial](#-padrão-de-terminologia-oficial)
+9. [Histórico de Versões](#-histórico-de-versões)
+10. [Licença](#-licença)
+11. [Sobre o Autor](#-sobre-o-autor)
 
 ---
 
 ## 🌟 Sobre o Pacote
 
-Este pacote foi arquitetado para oferecer uma experiência nativa em português sem qualquer atrito:
-* **Portátil e Autônomo:** Pode ser executado de qualquer pasta (ex: `C:\Projetos`, `Área de Trabalho`, `Downloads`, `Pen-drive`, `HD Externo`), sem requerer internet nem downloads extras.
-* **Patcher dinâmico do núcleo Electron:** Detecta a versão instalada e preserva o número oficial. Para a versão 2.23.0, o pré-teste confere a tabela atual do seletor, a lista de modos visíveis e o identificador Turbo antes de qualquer alteração. Versões posteriores que mudarem essa estrutura são bloqueadas até o bundle ser atualizado.
-* **Execução Independente e Desacoplada:** O inicializador integrado executa o aplicativo em processo isolado, sem poluir seu terminal com logs de debug e sem fechar o Antigravity ao fechar o script.
-* **Segurança do Motor do Agente:** Preserva estritamente os processos em background do `language_server.exe` para que seus assistentes de IA nunca sejam interrompidos abruptamente.
-* **Blindagem dos Editores de Chat:** Os componentes de texto rico (Lexical, Slate e Monaco Editor) são excluídos da tradução DOM; a varredura ocorre em blocos incrementais para preservar a responsividade.
+Este pacote foi arquitetado para oferecer uma experiência nativa em português do Brasil, com segurança total para a sua instalação:
+
+- **📦 Portátil e Autônomo:** Inclui runtime portátil do Node.js e pode ser executado diretamente de qualquer pasta (`Downloads`, `Área de Trabalho`, `C:\Projetos`, pen drive ou HD externo), sem exigir conexão com a internet nem dependências instaladas.
+- **🔧 Patcher Dinâmico Sem Downgrade:** Detecta automaticamente a versão instalada do Antigravity, preserva integralmente o número oficial da compilação e valida a estrutura do aplicativo antes de aplicar qualquer modificação.
+- **🚀 Execução Segura e Desacoplada:** O lançador integrado inicia o Antigravity em processo independente, mantendo o ambiente estável ao fechar o terminal do instalador.
+- **🤖 Proteção do Motor dos Agentes:** Preserva os processos em segundo plano do `language_server.exe` para não interromper agentes em andamento.
+- **🛡️ Blindagem dos Editores:** Os componentes de edição rica (Monaco, Lexical e Slate) são protegidos contra substituições acidentais no DOM, preservando código, prompts e terminais intactos.
 
 ---
 
@@ -97,120 +67,112 @@ Este pacote foi arquitetado para oferecer uma experiência nativa em português 
 
 | Área | Elementos Traduzidos |
 | :--- | :--- |
-| **Tela de Boas-Vindas & Início** | "Bem-vindo ao Antigravity", tela de autenticação, botões de conta Google e Workspace, assistente de primeiro uso localizado. |
-| **Barra Lateral & Histórico** | "Nova conversa", "Histórico de conversas", "Tarefas agendadas", "Projetos", "Fixados", "Recentes", filtros e pesquisa rápida. |
-| **Painel de Chat & Mensagens** | Prompts do usuário, respostas do assistente, avaliação de passos, botão "Parar Tarefa", "Processo de pensamento...", botões de ação e feedback. |
-| **Diálogos de Permissão** | Solicitações de autorização de terminal ("Solicitando sua permissão no Terminal:"), comandos shell, scripts JavaScript e abertura de URLs externas. |
-| **Configurações Globais** | Menus de Aparência, Geral, Temas (Claro, Escuro, Sistema), Personalização de Regras, Habilidades (Skills), Sidecars e Servidores MCP. |
-| **Menus Nativos do Windows** | Barra superior (Arquivo, Nova Janela, Editar, Exibir, Janela, Ajuda e "Verificar Atualizações"). |
-| **Bandeja do Sistema (Tray)** | Status de agentes ativos ("Nenhum agente em execução", "X agentes em execução"), "Abrir Antigravity" e "Sair". |
-| **Assistente da IDE & Setup** | Diálogos de onboarding, instalação da extensão no VS Code e configuração de rotas. |
-| **Erros e Alertas do Agente** | Mensagens de diagnóstico ("Execução do agente encerrada devido a erro.", reconexão com servidor, erros de rede e avisos de limite). |
+| **Boas-Vindas & Autenticação** | Tela inicial, saudações dinâmicas, login Google / Workspace, assistente inicial (*onboarding*) e termos de uso. |
+| **Barra Lateral & Histórico** | *"Nova conversa"*, *"Histórico de conversas"*, *"Tarefas agendadas"*, *"Projetos"*, *"Fixados"*, *"Recentes"*, tempo relativo por extenso e filtros. |
+| **Chat, Modelos & Planos** | Prompts, respostas, processos de pensamento, botões de ação (*Enviar*, *Parar*, *Pular*), níveis de raciocínio (*Baixo*, *Médio*, *Alto*, *Extra alto*), cotas de uso e cartões de assinatura. |
+| **Permissões & Modos de Execução** | Seletor de permissões (*Solicitar revisão*, *Padrão*, *Verificado*, *Automático*, *Turbo*), solicitações de terminal, scripts e comandos aprovados. |
+| **Paleta de Comandos (`Ctrl+Shift+P`)** | Todos os comandos centrais, categorias (*Comandos*, *Arquivos*, *Conversas*, *Projetos*), busca rápida e atalhos com teclas protegidas (`<kbd>`). |
+| **Customizações, Skills & Marketplace** | Guias de Regras, Habilidades (*Skills*), Servidores MCP, Contas de Plugins, permissões granulares e descrições do Marketplace. |
+| **Painéis Laterais (Sidecars)** | Tradução dedicada para **Swarm Board**, **Android Device Hub**, **Android Compose Preview** e **Visualizador Biomolecular (Mol\*)**. |
+| **Navegador Interno & Áudio/Voz** | Barra de navegação, *Drawer de Downloads*, rascunhos de comentários, seletor de microfone, gravação e transcrição ao vivo. |
+| **Menus Nativos & Bandeja (Tray)** | Barra superior (*Arquivo*, *Editar*, *Exibir*, *Janela*, *Ajuda*), menus de contexto nativos e status da bandeja do Windows. |
+| **WSL & Diagnósticos** | Mensagens de instalação/download WSL e alertas diagnósticos de rede, limite ou reconexão. |
 
 ---
 
 ## 📂 Estrutura da Pasta
 
 ```text
-<pasta-do-projeto>\
-├── Instalar-Traducao.bat    # Atalho rápido: aplique a tradução com 2 cliques
-├── Restaurar-Original.bat   # Atalho rápido: volte ao original de fábrica em 1 clique
-├── aplicar-traducao.ps1     # Script mestre PowerShell com barra de progresso visual
-├── restaurar-original.ps1   # Script de restauração modular e limpeza segura
-├── patch-antigravity.cjs    # Motor dinâmico automatizado sem downgrade
-├── tools/                   # Auditoria da interface e validação de backups
-│   ├── scan-untranslated.cjs
-│   ├── patch-plugin-empty-state.cjs
-│   └── verify-clean-asar.cjs
-├── app-pt.asar              # Gerado localmente; ignorado no Git por ser pacote compilado
-├── web-bundle/              # Pacote da interface web gráfica traduzida (React/Tailwind)
-│   ├── main.js              # Bundle da interface traduzida em PT-BR por Emerson Teles
-│   ├── index.html           # Ponto de entrada da interface
-│   ├── compiled_tailwind.css# Estilos visuais e temas
-│   └── ...
-├── README.md                # Este guia completo em formato Markdown moderno
-├── README.ag                # Guia idêntico para visualizadores e editores integrados
-├── AGENTS_PTBR.md           # Diretrizes operacionais para subagentes em Português
-└── LEIA-ME.txt              # Manual em texto puro para visualização rápida no Bloco de Notas
+Antigravity-Traducao-PTBR/
+├── Instalar-Traducao.bat         # Atalho rápido: aplique a tradução com 2 cliques
+├── Restaurar-Original.bat        # Atalho rápido: volte ao original de fábrica em 1 clique
+├── aplicar-traducao.ps1          # Script mestre PowerShell de instalação e cache
+├── restaurar-original.ps1        # Script de restauração modular e limpeza segura
+├── Find-Installations.ps1        # Localizador inteligente de instalações do Antigravity
+├── patch-antigravity.cjs         # Motor dinâmico de patch no app.asar e WSL
+├── sync-biomolecular-sidecar.ps1 # Sincronizador de tradução do Visualizador Biomolecular
+├── sync-android-sidecars.ps1     # Sincronizador dos painéis Android
+├── sync-swarm-sidecar.ps1        # Sincronizador do painel Swarm Board
+├── web-bundle/                   # Interface gráfica web localizada para PT-BR
+├── biomolecular-sidecar/         # Ativos localizados do Visualizador Biomolecular
+├── runtime/                      # Runtime portátil Node.js (Windows x64)
+├── tools/                        # Scripts de auditoria e verificação de integridade
+└── LEIA-ME.txt                   # Guia rápido em texto puro
 ```
 
 ---
 
 ## 🚀 Como Instalar (em 2 cliques)
 
-1. Dê um duplo clique no arquivo:
+1. Acesse a aba oficial de [**Releases**](https://github.com/Emertels/Antigravity-Traducao-PTBR/releases) e baixe o pacote portátil mais recente (`Antigravity-Traducao-PTBR-v...-Portable.zip`).
+2. Extraia todo o conteúdo do ZIP para uma pasta de sua preferência (ex.: `C:\Programas\Antigravity-Traducao-PTBR`).
+3. Dê um duplo clique no arquivo:
    ```cmd
    Instalar-Traducao.bat
    ```
-   *(Não precisa fechar o Antigravity antes: o instalador detecta e fecha o aplicativo automaticamente para aplicar a localização com total segurança).*
-2. O instalador automático irá:
-   - Instalador e restaurador validam primeiro caminhos do processo, registro e locais conhecidos; só quando nenhum candidato válido contém Antigravity.exe e `resources\app.asar` iniciam a busca profunda em unidades fixas e removíveis. A busca ignora pastas raiz do sistema e junctions, deduplica caminhos, mantém instalações distintas selecionáveis e não usa a barra sobreposta do PowerShell. Mantenha `Find-Installations.ps1` ao lado dos scripts.
-   - Criar um backup de fábrica modular em `_backups\<versão>\app.asar`.
-   - Executar o **Patcher Dinâmico**, instalando o núcleo traduzido (`app.asar`) e a interface gráfica web (`web-bundle`).
-   - Renovar o cache do Chromium para que a tradução apareça de imediato.
-3. Ao concluir, digite `S` para abrir o Antigravity com PT-BR. O bundle desta versão preserva os cinco perfis de execução, incluindo Turbo.
+   *(Não é necessário fechar o Antigravity manualmente antes: o instalador detecta e encerra a interface de forma segura antes de aplicar a tradução).*
+4. Ao concluir, pressione `S` para abrir o **Antigravity** já traduzido para Português do Brasil.
 
 > [!NOTE]
-> **Atualizações do aplicativo:** Sempre que o Google Antigravity receber uma atualização oficial, os arquivos originais serão reinstalados pelo próprio aplicativo. Para manter o programa em português, basta executar o `Instalar-Traducao.bat` novamente após a atualização.
+> **Atualizações do aplicativo:** Sempre que o Antigravity receber uma atualização oficial, os arquivos originais serão reinstalados pelo próprio aplicativo. Para manter o programa em português, basta executar o `Instalar-Traducao.bat` novamente ou baixar a versão mais recente nas [**Releases**](https://github.com/Emertels/Antigravity-Traducao-PTBR/releases).
 
 ---
 
 ## 🔄 Como Restaurar o Original de Fábrica
 
-Se desejar retornar o Antigravity exatamente ao padrão original em inglês:
+Para retornar o **Antigravity** exatamente ao estado original em inglês:
+
 1. Dê um duplo clique no arquivo:
    ```cmd
    Restaurar-Original.bat
    ```
-2. O restaurador detectará a versão instalada, recuperará o backup original de fábrica em `_backups\<versão>\app.asar` e restaurará o `web-bundle` original salvo para essa versão.
-3. Seu Antigravity voltará a ser o original genuíno instantaneamente.
+2. O restaurador identificará a versão instalada, recuperará o backup original salvo em `_backups\<versão>\app.asar`, reverterá os painéis laterais e limpará o cache da interface.
+3. Seu Antigravity voltará ao padrão original de fábrica instantaneamente.
 
 ---
 
 ## 🛡️ Sistema de Backup Modular e Segurança
 
-A integridade do seu aplicativo é prioridade máxima:
-* **Backup de Fábrica Modular por Versão:** Antes de realizar qualquer alteração, o instalador cria uma cópia idêntica do `app.asar` original na pasta:
-  `<pasta-do-Antigravity>\_backups\<versão>\app.asar`.
-* **Proteção contra Sobrescrita:** O backup original de fábrica nunca é substituído nem apagado em instalações posteriores.
-* **Reaplicação Segura:** O instalador compara o `web-bundle` instalado com o pacote atual e atualiza novas traduções, mantendo o backup original limpo da versão. Se detectar um `web-bundle` traduzido sem original correspondente, interrompe a instalação; restaure/reinstale a mesma versão original e execute novamente.
-* **Pasta do Projeto:** Scripts, documentação e arquivos de tradução ficam juntos no projeto. Backups brutos são armazenados somente em `<pasta-do-Antigravity>\_backups\<versão>\`.
-* **Preservação de Processos:** O `language_server.exe` nunca é finalizado abruptamente para garantir a continuidade dos agentes.
+- **Backup de Fábrica por Versão:** Antes de qualquer alteração, uma cópia exata do `app.asar` e do executável originais é salva em `<pasta-do-Antigravity>\_backups\<versão>\`.
+- **Proteção contra Sobrescrita:** Backups originais nunca são substituídos por arquivos já traduzidos em execuções repetidas.
+- **Reaplicação Idempotente:** Executar o instalador novamente verifica a integridade dos arquivos e permite atualizar apenas os pacotes modificados com total segurança.
+- **Fallback Automático nos Sidecars:** Caso atualizações removam backups locais de plugins, o pacote contém cópias limpas de referência para garantir reversão integral ao inglês.
 
 ---
 
 ## 📍 Diretórios no Computador
 
-* **Diretório do Aplicativo:**
-  `%LOCALAPPDATA%\Programs\antigravity\`
-* **Diretório de Recursos do Electron:**
-  `%LOCALAPPDATA%\Programs\antigravity\resources\`
-* **Pasta Segura de Backup Original:**
-  `%LOCALAPPDATA%\Programs\antigravity\_backups\`
-* **Diretório de Dados e Configurações:**
-  `%USERPROFILE%\.gemini\antigravity\`
+- **Diretório do Aplicativo:** `%LOCALAPPDATA%\Programs\antigravity\`
+- **Diretório de Recursos Electron:** `%LOCALAPPDATA%\Programs\antigravity\resources\`
+- **Pasta Segura de Backup Original:** `%LOCALAPPDATA%\Programs\antigravity\_backups\`
+- **Diretório de Dados e Configurações:** `%USERPROFILE%\.gemini\antigravity\`
 
 ---
 
 ## 📐 Padrão de Terminologia Oficial
 
-Este pacote segue rigorosamente os padrões de qualidade e naturalidade definidos por **Emerson Teles**:
-* **"aplicativo" / "aplicativos"** — Usado sempre; nunca "app" ou "apps" isolados.
-* **"tokens"** — Mantido tecnicamente correto; nunca traduzido para "fichas".
-* **"Direcionar"** — Tradução precisa para a função *Steer*.
-* **"ativar" / "desativar"** — Padronizado no lugar de "habilitar / desabilitar".
-* **"espaço de trabalho"** — Tradução consistente para *workspace*.
+Este pacote segue os padrões consistentes de naturalidade e clareza técnica adotados por **Emerson Teles**:
+
+- **"aplicativo" / "aplicativos"** — Padronizado em toda a interface (evitando anglicismos como *"app"* isolado).
+- **"tokens"** — Mantido no termo técnico consagrado (sem traduções artificiais como *"fichas"*).
+- **"Direcionar"** — Tradução precisa para a função *Steer*.
+- **"ativar" / "desativar"** — Adotado de forma consistente no lugar de *"habilitar / desabilitar"*.
+- **"espaço de trabalho"** — Tradução padronizada para *workspace*.
+- **Swarm** — Mantido como termo técnico original na interface do painel *Swarm Board*.
 
 ---
 
-## ✍️ Créditos e Autoria
+## 📝 Histórico de Versões
 
-* **Tradução PTBR - Emerson Teles**
-* **Engenharia e Arquitetura:** Emerson Teles
-* **Localização:** Português do Brasil (`pt-BR`)
-* **Distribuição:** Pacote portátil, autônomo e de alta confiabilidade.
+Para acompanhar todas as novidades, versões compatíveis e correções detalhadas de cada lançamento, consulte a aba oficial de [**Releases**](https://github.com/Emertels/Antigravity-Traducao-PTBR/releases) ou o arquivo [CHANGELOG.md](CHANGELOG.md).
 
-*Google Antigravity é uma marca registrada da Google LLC. Este pacote de tradução é uma personalização desenvolvida de forma independente por Emerson Teles.*
+---
+
+## 📄 Licença
+
+Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
+
+*Antigravity é um produto desenvolvido pela Google LLC. Este pacote de tradução é um projeto comunitário independente sem vínculo oficial.*
 
 ---
 
@@ -223,14 +185,17 @@ Entusiasta de tecnologia, informática, jogos, manutenção de sistemas e tradu�
 ### 🛠️ Projetos & Contribuições
 
 - [AI-Chat-Vault](https://github.com/Emertels/AI-Chat-Vault) — Backup portátil e recuperação de conversas locais de 20+ ferramentas e assistentes de IA.
-- [Antigravity — Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR) — Localização completa do Google Antigravity Desktop para Português do Brasil.
+- [Antigravity — Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR) — Localização completa do Antigravity Desktop para Português do Brasil.
+- [ASUS Network Monitor](https://github.com/Emertels/ASUS-Network-Monitor) — Monitor de rede e diagnóstico térmico em tempo real para roteadores ASUS no Windows e Android.
 - [Codex Router — Tradução PT-BR](https://github.com/Emertels/CodexRouter-Traducao-PTBR) — Pacote de tradução e localização do Codex Router Control Center em PT-BR.
 - [Cursor AI — Tradução PT-BR](https://github.com/Emertels/Cursor-Traducao-PTBR) — Localização completa e profunda do Cursor AI para Português do Brasil.
 - [Devin AI — Tradução PT-BR](https://github.com/Emertels/Devin-Traducao-PTBR) — Tradução e localização completa do Devin Desktop para Português do Brasil.
 - [GPU Tweak III — Tradução PT-BR](https://github.com/Emertels/GPU-Tweak-III-Traducao-PTBR) — Tradução em português brasileiro e instalador automatizado para ASUS GPU Tweak III.
 - [ICSee Desktop Viewer](https://github.com/Emertels/ICSee-Desktop-Viewer) — Aplicativo desktop moderno e portátil para visualização e controle de câmeras ICSee e ONVIF no Windows.
 - [Microsoft Photos Fix](https://github.com/Emertels/Microsoft-Photos-Fix) — Solução definitiva em PowerShell e C# para rota de inicialização rápida e visualização no app Fotos do Windows.
+- [Nocturne Dock](https://github.com/Emertels/NocturneDock) — Dock moderno, portátil e minimalista para Windows com múltiplos docks independentes.
 - [PSBBN-Translator](https://github.com/Emertels/PSBBN-Translator) — Suíte corporativa de tradução e localização para o PSBBN Definitive Project (PlayStation 2) em 40 idiomas.
+- [Silent Hill 4: The Room — Tradução PT-BR](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR) — Tradução completa e definitiva em português brasileiro para PC.
 - [Silent Hill: Homecoming — Tradução PT-BR](https://github.com/Emertels/Silent-Hill-Homecoming-Traducao-PTBR) — Tradução e revisão completa do jogo para PC em português brasileiro.
 - [Suite-Emuladores](https://github.com/Emertels/Suite-Emuladores) — Suíte inteligente em PowerShell para download e atualização autônoma de 56 emuladores e frontends no Windows.
 - [Xbox 360 Controller Calibration Tool](https://github.com/Emertels/Xbox-360-Controller-Calibration-Tool) — Ferramenta profissional para calibração avançada de controles Xbox 360 no Windows.
