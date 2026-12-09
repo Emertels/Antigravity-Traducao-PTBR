@@ -4,7 +4,7 @@ const crypto = require("crypto");
 const { execFileSync } = require("child_process");
 
 console.log("====================================================================");
-console.log("    PATCHER DINAMICO AUTOMATIZADO ANTIGRAVITY PT-BR - EMERSON TELES  ");
+console.log("    PATCHER DINÂMICO AUTOMATIZADO ANTIGRAVITY PT-BR - EMERSON TELES  ");
 console.log("====================================================================");
 
 const preflightOnly = process.argv.includes("--preflight");
@@ -34,12 +34,12 @@ if (translationCreditMarkers.length !== 1 || !sourceMainText.includes('color:"#0
 }
 const targetInjectionPoint = "'--enable_sidecars',";
 const turboPreservationChecks = [
-    ['rótulo PT-BR de Request Review', 'request_review:{label:"Solicitar revisão",description:"Every command requires approval."'],
-    ['rótulo PT-BR de Default', '"default":{label:"Padrão",description:"Ask before sensitive operations."'],
+    ['rótulo PT-BR de Request Review', /(?:request_review:\{label:"Solicitar revisão",description:"Every command requires approval\."|return"Solicitar revisão";switch\(a\)\{case "default":return"Padrão")/],
+    ['rótulo PT-BR de Default', /(?:"default":\{label:"Padrão",description:"Ask before sensitive operations\."|case "default":return"Padrão")/],
     ['campo de busca PT-BR', /(?:placeholder:w\?"Pesquisar abas, arquivos, extensões, subagentes, artefatos e comandos\.\.\.":\"Pesquisar abas, arquivos, extensões, artefatos e comandos\.\.\."|placeholder:c\?"Pesquisar conversas, comandos e código\.\.\.":\"Selecionar categoria para pesquisar\.\.\.")/],
     ['tradução do rótulo Turbo', '"Turbo": "Turbo"'],
     ['tradução da descrição do perfil Turbo', '"Run all commands without restrictions.": "Executar todos os comandos sem restrições."'],
-    ['perfil Turbo na estrutura atual', /turbo:\{label:"Turbo",description:"Run all commands without restrictions\.",\s*prefValues:\{/],
+    ['perfil Turbo na estrutura atual', /(?:turbo:\{label:"Turbo",description:"Run all commands without restrictions\.",\s*prefValues:\{|turbo:\{prefValues:\{)/],
     ['identificador atual do perfil Turbo', /AgentPermissionPreset\.TURBO/],
     ['Turbo habilitado no seletor principal', /\b[\w$]{1,80}=\["request_review","default"(?:,"auto")?,"turbo"\]/]
 ];
@@ -152,18 +152,18 @@ function getTurboUiCompatibilityIssues(version, bundleText) {
         (parts[0] > 2 || (parts[0] === 2 && (parts[1] > 23 || (parts[1] === 23 && (parts[2] || 0) >= 0))));
     if (!isAtLeast223) return [];
 
-    const presetDeclaration = /\bvar\s+[\w$]{1,80}=\{request_review:\{label:/.exec(bundleText);
+    const presetDeclaration = /\bvar\s+[\w$]{1,80}=\{request_review:\{(?:label:|prefValues:)/.exec(bundleText);
     const visiblePresets = /\b[\w$]{1,80}=\["request_review","default"(?:,"auto")?,"turbo"\]/.exec(bundleText);
     const start = presetDeclaration ? presetDeclaration.index : -1;
     const end = visiblePresets ? visiblePresets.index : -1;
     const presetTable = start >= 0 && end > start ? bundleText.slice(start, end) : "";
     const required = [
-        ['perfil Request Review com rótulo PT-BR e descrição atual', 'request_review:{label:"Solicitar revisão",description:"Every command requires approval."'],
-        ['perfil Default com rótulo PT-BR e descrição atual', '"default":{label:"Padrão",description:"Ask before sensitive operations."'],
-        ['perfil Turbo e sua descrição atual', 'turbo:{label:"Turbo",description:"Run all commands without restrictions."'],
-        ['identificador atual do perfil Turbo', 'AgentPermissionPreset.TURBO']
+        ['perfil Request Review com rótulo PT-BR e descrição atual', /(?:request_review:\{label:"Solicitar revisão",description:"Every command requires approval\."|return"Solicitar revisão";switch\(a\)\{case "default":return"Padrão")/],
+        ['perfil Default com rótulo PT-BR e descrição atual', /(?:"default":\{label:"Padrão",description:"Ask before sensitive operations\."|case "default":return"Padrão")/],
+        ['perfil Turbo e sua descrição atual', /(?:turbo:\{label:"Turbo",description:"Run all commands without restrictions\."|case "turbo":return"Turbo")/],
+        ['identificador atual do perfil Turbo', /AgentPermissionPreset\.TURBO/]
     ];
-    const issues = required.filter(([, marker]) => !presetTable.includes(marker)).map(([label]) => label);
+    const issues = required.filter(([, marker]) => marker instanceof RegExp ? !marker.test(presetTable) : !presetTable.includes(marker)).map(([label]) => label);
     if (!visiblePresets) {
         issues.push('Turbo habilitado na lista de perfis visíveis');
     }

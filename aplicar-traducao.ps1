@@ -669,6 +669,14 @@ if (Test-Path -LiteralPath $androidSidecarHelper -PathType Leaf) {
         Write-Host "[!] Aviso ao sincronizar painéis Android: $($_.Exception.Message)" -ForegroundColor Yellow
     }
 }
+$swarmSidecarHelper = Join-Path $scriptDir "sync-swarm-sidecar.ps1"
+if (Test-Path -LiteralPath $swarmSidecarHelper -PathType Leaf) {
+    try {
+        $null = & $swarmSidecarHelper -Mode Install -AntigravityInstallDir $agyDir
+    } catch {
+        Write-Host "[!] Aviso ao sincronizar painel Swarm: $($_.Exception.Message)" -ForegroundColor Yellow
+    }
+}
 # 6.1 Limpar os caches após cada execução para carregar traduções atualizadas,
 # inclusive quando o patch principal e o sidecar já estavam instalados.
 $roamingAgy = Join-Path $env:APPDATA "Antigravity"

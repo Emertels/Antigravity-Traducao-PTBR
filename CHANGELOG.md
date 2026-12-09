@@ -1,4 +1,30 @@
-## v1.8.0 — Antigravity 2.35.1 / 2.35.2 — 26/11/2026
+## Antigravity PT-BR v1.9.0 — v2.36.0 / v2.37.0 / v2.38.0 / v2.39.0
+
+### Compatibilidade com Antigravity 2.39.0
+- **Validação da versão 2.39.0:** o pré-teste do patch foi executado contra a instalação local 2.39.0 e aprovou a estrutura de injeção, o seletor de permissões e o modo Turbo. A base localizada do `web-bundle` continua sendo 2.38.0; o patch preserva a interface e o comportamento 2.39.0 sem substituir os ativos por uma compilação antiga.
+
+### Traduções e melhorias da base 2.38.0 (mantidas na 2.39.0)
+- **Migração do `web-bundle` para a Base 2.38.0:** Extraído o `main.js` e todos os ativos (`jetbox.css`, `compiled_tailwind.css`, `prism_bundle.js`, `diff_worker.js`, `page_agent_bundle.js`, `page_facade_bundle.js`, `audio_processor.js`) diretamente da versão **2.38.0**, preservando integralmente a interface, os novos recursos e a estrutura do seletor **Turbo** (`UY`, `WN`, `sU`/`tU`, `P_`).
+- **Novos Recursos da 2.38.0 (+119 entradas específicas da 2.38.0, incluindo 31 descrições de habilidades de plugins, `Wrap lines` → *"Quebrar linhas"*, `Switch to RTL/default text direction`, `"Advanced"` → *"Avançado"*, e correção de `Delete` → *"Excluir"* no menu de contexto):**
+  - **Efeitos sazonais:** `"Seasonal touches"` → *"Toques sazonais"*, `"Small holiday details through Jan 1"` → *"Pequenos detalhes festivos até 1º de janeiro"*, `"Hide Seasonal Touches"` → *"Ocultar toques sazonais"* (também no menu nativo) e `"Hide snow"` → *"Ocultar neve"*.
+  - **Privacidade da Conta:** `"Hide name and email"` → *"Ocultar nome e e-mail"*, `"Hidden"` → *"Oculto"* e *"Oculta seu nome, e-mail e foto de perfil da saudação, das configurações e das telas de feedback."*
+  - **Automações Contínuas:** `"Same conversation each run"` → *"Mesma conversa a cada execução"*, `"New conversation each run"` → *"Nova conversa a cada execução"*, `"Change conversation"` → *"Alterar conversa"*, `"in the same conversation"` → *"na mesma conversa"* e aviso do Modo Batalha.
+  - **Navegador, Cookies & Sites Aprovados:** `"Cookies by Site"` → *"Cookies por site"*, `"Back to Cookies by Site"` → *"Voltar para Cookies por site"*, `"Select Chrome profile"` → *"Selecionar perfil do Chrome"*, `"Clear Browsing Data?"` → *"Limpar dados de navegação?"*, `"Browser File Downloads"` → *"Downloads de arquivos do navegador"*, `"Approved Sites"` → *"Sites aprovados"* e `"Site Access"` → *"Acesso a sites"*.
+  - **Cotas, Redefinições Acumuladas & Chaves de API:** `"Banked Resets"` → *"Redefinições acumuladas"*, `"Use 1 banked reset?"` → *"Usar 1 redefinição acumulada?"*, `"Gemini quota restored to 100%!"` → *"Cota do Gemini restaurada para 100%!"*, `"API Keys"` → *"Chaves de API"*, `"Gemini API Key"` → *"Chave da API Gemini"*, `"Enter API key"` → *"Digite a chave de API"* e link/descrição *"Adicionar sua chave do Google AI Studio para usar modelos Gemini com preço de API nos chats neste computador."*.
+- **Janela de Contexto, Seletor de Projetos, Visualizador Biomolecular & Menu de Imagem (2.38.0):** Traduzidos `"Context Window"` → *"Janela de contexto"*, `"% used"` → *"% usado"*, `"of"` → *"de"* (`414.6K de 512K tokens`), `"Free"` → *"Livre"* (em vez de *"Gratuito"*), `"No projects found"` → *"Nenhum projeto encontrado"* no overlay do seletor de projetos, tooltips da barra de pesquisa (*"Correspondência anterior (Shift+Enter)"*, *"Próxima correspondência (Enter)"*), status de exibição de componentes no **Visualizador Biomolecular** (`Showing`/`Hiding` → *"Mostrando Águas/Açúcares/Ligantes/Cadeias laterais…"* / *"Ocultando …"*), e os itens do menu de contexto de mídia `"Copy Image"` → *"Copiar imagem"*, `"Save Image"` → *"Salvar imagem"*, `"Save Video"` → *"Salvar vídeo"*, `"Copy File Path"` → *"Copiar caminho do arquivo"* e `"Copy File Name"` → *"Copiar nome do arquivo"*, além das opções de tabela `"Maximize Width"` → *"Maximizar largura"* e `"Minimize Width"` → *"Minimizar largura"*.
+  - **Live Voice, Filas, Permissões & Revisão:** Tags de avaliação pós-chamada do Live Voice (*"Não me entendeu bem"*, *"Respostas claras"*, *"Voz natural"*, etc.), `"Voice dictation error"` → *"Erro no ditado por voz"*, `"Queued for delivery to the agent"` → *"Na fila para envio ao agente"*, `"Delivered to agent"` → *"Entregue ao agente"*, `"Show more"` → *"Mostrar mais"* (lista de 200 linhas na Revisão), `"Personal Agents"` / `"Team Agents"` e `"Computer app access"` / `"Sensitive action confirmation"`.
+- **Seletor de Modelos & Cartão de Upgrade (2.37.0):** Traduzidos os novos rótulos e cartões de assinatura do seletor de modelos: `"Upgrade for access"` $\rightarrow$ *"Fazer upgrade para acessar"*, `"Paid Pro"` $\rightarrow$ *"Pro pago"*, `"Available on paid Google AI Pro and Ultra plans. Not included with your current plan."` $\rightarrow$ *"Disponível nos planos pagos Google AI Pro e Ultra. Não incluído no seu plano atual."*, `"Starter Quota"` $\rightarrow$ *"Cota Inicial"*, `"Higher limits on AI Pro"` $\rightarrow$ *"Limites maiores no AI Pro"*, `"Start paid Pro for Argon & Neon"` $\rightarrow$ *"Assine o Pro pago para Argon e Neon"*, `"Higher limits on AI Ultra"` $\rightarrow$ *"Limites maiores no AI Ultra"*, `"Upgrade to AI Ultra"` $\rightarrow$ *"Fazer upgrade para o AI Ultra"*, `"Upgrade for highest rate limits"` $\rightarrow$ *"Faça upgrade para os maiores limites de uso"*, `"View plans"` $\rightarrow$ *"Ver planos"* e `"Upgrade"` $\rightarrow$ *"Fazer upgrade"*.
+- **Menu de Contexto, Overlays, `@drive:`, Compose Preview & `/automation` (2.37.0):** Traduzidos diretamente no código os itens do menu nativo de contexto das conversas (*Renomear*, *Fixar*/*Desafixar*, *Marcar como não lida*/*lida*, *Copiar* → *Nome da conversa* / *ID da conversa* / *Nome do projeto* / *Nome do espaço de trabalho*, *Bifurcar* → *Bifurcar na pasta atual* / *Bifurcar em novo Git Worktree* (tooltips, avisos *"Criando a conversa bifurcada..."* / *"Criando git worktree para a conversa bifurcada..."* e cartão *"Conversa bifurcada"* / *"Ramificada a partir da conversa..."*), *Dividir* → *Dividir à direita* / *Dividir abaixo* / *Substituir por nova*, *Compartilhar*, *Parar*, *Arquivar*, *Excluir*, *Restaurar*, *Excluir permanentemente*), os menus nativos *Copiar*/*Recortar*/*Colar* e o menu de contexto das abas (*Fixar aba*/*Desafixar aba*, *Fechar aba*, *Fechar outras abas*, *Fechar abas à esquerda*, *Fechar abas à direita*), o overlay do seletor de projetos (*"Nenhum projeto"*, *"Novo projeto"* com `p` minúsculo, *"Selecione uma pasta."*, *"Configurações do projeto"*, *"Novo projeto remoto"*, *"Criar projeto"*, *"Clonar do remoto"*, *"Clonar deste computador"*), o exemplo do sidecar **Android Compose Preview** (*"Mostrar HomeScreenPreview no Android Compose Preview"*) e os estados dinâmicos de progresso e status do **Android Device Hub** (*"Baixando emulador..."*, *"Descompactando emulador..."*, *"Baixando imagem do sistema..."*, *"Criando..."*, *"Iniciando..."*, *"Parando..."*, *"Excluindo..."*, *"Conectando"*, *"Autorizando"*, *"Permissões USB ausentes"*, *"Modo de tela dupla"*, *"Falha no espelhamento"*, etc.), o prompt inserido por `/automation` (*"Guie-me na criação de uma tarefa automatizada"*), a variante de esforço **`(XHigh)`** → *"(Extra alto)"*, remoção de `text-transform: capitalize` em *"Interface do sistema"* (evitando *"Interface Do Sistema"*) e todas as menções do **Google Drive (`@drive:`)** com tipo e data dinâmica (*"Pasta • Modificado em 20 de jul. de 2026"*, *"Google Docs • Modificado em 26 de nov. de 2026"*, *"PDF • Modificado em 6 de fev. de 2025"*, *"Modificado em 6 de mai. de 2026"*, *"Modificado hoje/ontem"*).
+- **Novas Strings da Versão 2.37.0 (+182 entradas):** Adicionadas traduções para novos diálogos, configurações e recursos da 2.37.0, incluindo saudações dinâmicas da tela inicial (*"Olá, \<nome\>, o que devemos construir hoje?"*, *"Bem-vindo de volta, \<nome\>..."*, *"Bom ver você, \<nome\>..."*), selo e aviso de permissões (*"Das configurações"*, *"Padrão e Auto precisam do sandbox de terminal, que não está disponível neste host."*), aviso do seletor de modelos (*"Aplica-se ao /btw e às mensagens enviadas após este turno"*), estado vazio de automações (*"Nenhuma automação ainda"*), configurações do navegador integrado e downloads (*"Pasta onde os arquivos baixados no navegador integrado são salvos."*), botão *"Alterar"* no Modo de voz, *"Selecione uma pasta."*, *"Novo projeto"* (com `p` minúsculo), tooltips de blocos de código (*"Mencionar bloco de código"*, *"Copiar código"*), descrições de **27 habilidades do Codex** em Customizações e **29 plugins do Marketplace** (`invideo`, `Harvey`, `Linear`, `Notion`, `Grafana Cloud`, `Kling AI`, `Meshy`, `Mobbin`, `Monday`, `MongoDB Atlas`, `Neo4j`, `Postman`, `Railway`, etc.), bifurcação em worktree (*"Bifurcar na pasta atual"*, *"Bifurcar em novo Git Worktree"*), ambientes pausados (*"Ambiente pausado"*, *"Retome-o para ver suas alterações do git."*), tópicos e notificações silenciosas (*"Responder no tópico"*, *"Enviado como aviso silencioso..."*, *"Mensagem não lida"*), *"Instâncias de Controle Remoto"*, *"Pesquisar configurações"* e controles de áudio/gravação.
+
+### Tela de Boas-Vindas, Onboarding & Swarm
+- Adicionada tradução para **`Welcome to Antigravity!`** $\rightarrow$ *"Bem-vindo ao Antigravity!"*.
+- Adicionada tradução para **`Summarizing call...`** $\rightarrow$ *"Resumindo chamada..."*.
+- **Painel de Swarm (`sync-swarm-sidecar.ps1`):** Adicionada tradução direta do sidecar `swarm_board` (`index.html` e `app.js`, mantendo backup e restauração limpa), traduzindo *"Nenhum swarm nesta conversa"*, *"Aguardando por um swarm"*, *"Swarms iniciados nesta conversa aparecem aqui automaticamente, com seu quadro, membros e grafo de @menções. Inicie um com `/swarm`."*, abas (*Visão geral*, *Quadro*, *Membros*, *Grafo*, *Bruto*) e controles de replay, mantendo o termo técnico **Swarm**.
+- **Auditoria de Interface (`scan-untranslated.cjs`):** Varredura completa de 857 candidatos de rótulo/descrição em `web-bundle/main.js` confirmou cobertura total em português (74 literais já traduzidos diretamente no código).
+- Adicionadas as variantes com apóstrofo reto (`'`) e corrigida a tradução direta em JSX dos textos com nós de texto separados no modal *"Mais uma coisa antes de começar..."* (*"Otimizado para você"*, *"Você está no controle"* — *"Os agentes do Antigravity são poderosos..."* — e *"Mantenha-se atualizado"*).
+
+## Antigravity PT-BR v1.8.0 — v2.35.1 / v2.35.2
 
 ### Interface, Permissões, Chat de Voz & Tempo Relativo
 - **Tempo Relativo por Extenso:** Atualizado o formatador `zD` e o fallback em `_trAgy` para exibir unidades por extenso no singular e plural (`1 minuto`, `7 minutos`, `1 hora`, `2 horas`, `1 dia`, `6 dias`, `1 semana`, `2 semanas`, `1 mês`, `2 meses`, `1 ano`, `3 anos`).
@@ -8,7 +34,7 @@
 - **Marketplace, Atalhos & Filtros:** Traduzidos `Only Archived` $\rightarrow$ *"Apenas arquivadas"*, `Only Automations` $\rightarrow$ *"Apenas automações"*, `Submit (↵)` $\rightarrow$ *"Enviar (↵)"*, `Search shortcuts...` $\rightarrow$ *"Pesquisar atalhos..."*, `No` $\rightarrow$ *"Não"*, descrições de plugins no Marketplace (`Kling AI`, `Meshy`, `Midpage Legal Research`, `mumo`, `Orca Security`, `Passim AI`) e removido `text-transform: capitalize` de *"Interface do sistema"* e *"Solicitar revisão"*.
 - **Visualizador Biomolecular (`biomolecular-sidecar`):** Traduzidos *"Found N structure files."* $\rightarrow$ *"N arquivo(s) de estrutura encontrado(s)."* e *"Error scanning files:"* $\rightarrow$ *"Erro ao verificar arquivos:"*.
 
-## v1.7.0 — Antigravity 2.35.1 — 25/11/2026
+## Antigravity PT-BR v1.7.0 — v2.35.1 / v2.35.2
 
 ### Seletor de Modelos, Esforço de Pensamento & Tooltips de Planos
 - **Tag de Modelos Novos (`Novo`):** Corrigida a tradução do emblema `"New"` de *"Nova"* para *"Novo"* no seletor de modelos (ex.: `Gemini 4 Hydrogen`).
@@ -21,7 +47,7 @@
 - **Termo `Swarm` Preservado:** Mantida a palavra técnica *"Swarm"* / *"Swarms"* sem traduzir para *"enxame"* (*"Nenhum swarm nesta conversa"*, *"Swarms iniciados nesta conversa..."*, *"Aguardando por um swarm"*).
 - **Chat por Voz & Títulos:** Traduzidos *"Chat por voz iniciado · ..."*, *"Chat por voz encerrado · ..."*, *"Transcrição de voz"*, *"Transcrição ao vivo"*, *"Editar título da conversa"* (apenas inicial maiúscula), *"Criar novo projeto"* (apenas inicial maiúscula), *"Escuro Padrão"* / *"Claro Padrão"* (padronizados com P maiúsculo no seletor de tema), *"Verificar versão do Antigravity"* e *"Conversa de teste simples"*.
 - **Ações de Cópia & Notificação de Arquivamento:** Traduzidos *"Copiar comando"*, *"Copiar transcrição"*, *"Copiar imagem"*, *"Copiar comando gh auth login"*, *"Copiar detalhes da versão"*, *"Copiar como Markdown"*, *"Copiar para a área de transferência"* e o toast com ícone embutido *"Veja os itens arquivados na barra lateral (menu)."* / *"(Personalizar barra lateral)."*.
-- **Onboarding (Termos & Telemetria), Cota de Uso (`Weekly limit, resets in ...`) & WSL (`dist/wsl.js`):** Traduzido o modal *"Mais uma coisa antes de começar…"* (*"Personalize sua experiência no agente..."*, *"Proteções automatizadas ajudam..."*, *"Os agentes do Antigravity são poderosos..."*, *"Ajude-nos a melhorar o Antigravity."*, *"Permita que o Google colete e use seus dados de interações, sujeito aos Termos de Serviço do Google Antigravity e à Política de Privacidade do Google. Você pode controlar isso nas suas configurações a qualquer momento."*, *"Inscreva-se para receber boletins informativos..."*, *"A telemetria está desativada para a sua conta..."* e botão *"Continuar"*); corrigido o formato combinado *"Weekly limit, resets in ..."* $\rightarrow$ *"Limite semanal, redefine em ..."* (e diário/por hora); traduzidas as mensagens do WSL em `dist/wsl.js` (*"Baixando o binário do Antigravity…"*, *"Instalando em \<distro\>…"* e erros/avisos de caminho) e alertas de falha do WSL em `dist/main.js` pelo `patch-antigravity.cjs`.
+- **Onboarding (Termos & Telemetria), Cota de Uso (`Weekly limit, resets in ...`) & WSL (`dist/wsl.js`):** Traduzido o modal *"Mais uma coisa antes de começar…"* (*"Personalize sua experiência no agente..."*, *"Proteções automatizadas ajudam..."*, *"Os agentes do Antigravity são poderosos..."*, *"Ajude-nos a melhorar o Antigravity."*, *"Permita que o Google colete e use seus dados de interações, sujeito aos Termos de Serviço do Antigravity e à Política de Privacidade do Google. Você pode controlar isso nas suas configurações a qualquer momento."*, *"Inscreva-se para receber boletins informativos..."*, *"A telemetria está desativada para a sua conta..."* e botão *"Continuar"*); corrigido o formato combinado *"Weekly limit, resets in ..."* $\rightarrow$ *"Limite semanal, redefine em ..."* (e diário/por hora); traduzidas as mensagens do WSL em `dist/wsl.js` (*"Baixando o binário do Antigravity…"*, *"Instalando em \<distro\>…"* e erros/avisos de caminho) e alertas de falha do WSL em `dist/main.js` pelo `patch-antigravity.cjs`.
 - **Formulário Completo de Feedback & Dispositivos de Áudio:** Traduzidas todas as categorias (*Relatório de bug*, *Solicitação de recurso*, *Autenticação e faturamento*, *Problema no Controle Remoto*, *Feedback geral*), descrições detalhadas, listas com marcadores, placeholders, validações e anexo de logs/capturas; corrigido também o prefixo `Communications -` $\rightarrow$ *"Comunicações - "* na lista de microfones das Configurações de Voz e no tradutor dinâmico.
 - **Menu de Exibição e Ordenação da Barra Lateral:** Traduzidos *"Ordenar projetos"* (`Sort Projects`), *"Ordenar espaços de trabalho"* (`Sort Workspaces`), *"Decorações"* (`Decorations`) e *"Ambiente"* (`Environment`).
 - **Aba Contas de Plugins (`Contas`):** Traduzidos *"Used for:"* → *"Usado para:"*, *"Domains:"* → *"Domínios:"*, *"Add account"* → *"Adicionar conta"*, *"Add label"* → *"Adicionar rótulo"*, *"Signing out…"* → *"Saindo…"* e os rótulos dinâmicos de acessibilidade (*"Adicionar rótulo para ..."*, *"Tornar ... a conta padrão de ..."*, *"Novo segredo para ..."*).
@@ -129,7 +155,7 @@
 - **Crédito de Autoria Preservado:** Mantido o crédito oficial `"Tradução PT-BR: Emerson Teles"` em destaque azul-turquesa `#00adb5` no cartão da versão em Configurações.
 - **Terminologia Padronizada:** Aderência integral ao padrão de Emerson Teles: "aplicativo" (nunca "app"), "tokens" e Português do Brasil (`pt-BR`).
 
-## v1.6.0 — Antigravity 2.28.2 — 30/10/2026
+## Antigravity PT-BR v1.6.0 — v2.28.2
 
 ### Atualização do frontend e traduções
 - Revisados os prints desta conversa: acrescentadas traduções para navegação de conversas, categorias de plugins, textos de automação, metadados, descrições visíveis e aviso de privacidade. Os nomes próprios dos serviços foram preservados.
@@ -159,7 +185,7 @@
 - Correção refinada após conferir o DOM da 2.28.2: o percentual é renderizado em um nó separado e o sufixo é literalmente `% left`, não a frase completa `86% left`; o sufixo agora é traduzido diretamente para `% restante`.
 - Patcher pré-testado contra o ASAR instalado 2.28.2; sintaxe JavaScript e do scanner validadas. Instalação 2.28.2 e varredura combinada concluídas; 0 candidatos sem mapeamento. ZIP portátil sem documentação, com 26 arquivos e 39.631.850 bytes. SHA-256: `FEAEC81ACC13D5AB13DDBA78CA5007D0B5B33030CF3F95D7885C37F90C9CB6F9`. Release v1.6.0 atualizada em 30/10/2026.
 
-## v1.5.0 — Antigravity 2.26.0 — 24/10/2026
+## Antigravity PT-BR v1.5.0 — v2.26.0
 
 ### Tradução e interface atual
 
@@ -201,12 +227,12 @@ Antigravity-Traducao-PTBR-v1.5.0-Portable.zip — 25 arquivos, 39543789 bytes.
 SHA-256: E5CEA1A54B2DBF66A415D7D997A72250780C8F9D6BBB69968ABF3D5A0F221179
 
 
-## v1.4.0 — Antigravity 2.24.0 — 18/10/2026
+## Antigravity PT-BR v1.4.0 — v2.23.0 / v2.24.0 / v2.25
 
 ### Revisão local — Antigravity 2.25
 - 22/10/2026: traduzidos os itens “Display” → “Exibição” e “Archived Only” → “Somente arquivados” no submenu de filtros do histórico; as traduções foram aplicadas diretamente aos rótulos renderizados e acrescentadas ao catálogo.
 
-### Diagnóstico do instalador e runtime portátil — 18/10/2026
+### Diagnóstico do instalador e runtime portátil
 - Corrigida a mensagem ambígua “Node.js ou patch-antigravity.cjs não encontrado”, que não indicava qual dependência faltava e interrompia a instalação em computadores sem Node.js no `PATH`.
 - O ZIP portátil agora inclui o runtime oficial Node.js 24.21.0 para Windows x64 em `runtime/node.exe`, além da licença distribuída pela Node.js Foundation. O instalador e o restaurador preferem esse runtime e usam `node.exe` do `PATH` como alternativa.
 - Separadas as mensagens de arquivo `.cjs` ausente e runtime ausente. Os avisos orientam extrair o ZIP completo e confirmam que nenhum arquivo foi alterado.
@@ -219,7 +245,7 @@ SHA-256: E5CEA1A54B2DBF66A415D7D997A72250780C8F9D6BBB69968ABF3D5A0F221179
 - 19/10/2026: corrigido o tooltip “Project Settings” do seletor de projetos. Embora já existisse no catálogo, o texto era passado como `label` de uma ação dinâmica e escapava da tradução DOM; as duas ações agora recebem diretamente “Configurações do projeto”.
 - Removido do diretório local e excluído do pacote o backup temporário `web-bundle/main.js.bak`; apenas o bundle atual é distribuído.
 
-### Correção da origem ativa do Visualizador Biomolecular — 17/10/2026
+### Correção da origem ativa do Visualizador Biomolecular
 - Corrigido o motivo de o painel continuar inteiramente em inglês: o Antigravity estava servindo o pacote ativo `~/.gemini/config/plugins/science/sidecars/biomolecular_structure_viewer`, enquanto o sincronizador anterior atualizava apenas a cópia do cache de marketplaces.
 - Atualizado o sincronizador para localizar as duas origens, validar a versão da cópia ativa pelo `plugin.json` do plugin Science e manter backup original separado sob `_backups/biomolecular-sidecar/gemini-config/1.3.0`.
 - Aplicadas as 39 substituições ao pacote ativo do Visualizador Biomolecular 1.3.0; o backup original foi criado a partir dos arquivos verificados. Após reabrir o app, as rotas ativas `/ui.html` e `/main.js` responderam HTTP 200; o HTML declara `lang="pt-BR"`, o bundle servido tem 184.209 bytes e contém os 23 rótulos visíveis conferidos no print — incluindo “Representação”, “Componentes”, “Selecionar e personalizar”, “Nenhuma seleção ainda” e “Salvar”. A frase original “No selections yet” não aparece na resposta ativa.
@@ -253,70 +279,70 @@ SHA-256: E5CEA1A54B2DBF66A415D7D997A72250780C8F9D6BBB69968ABF3D5A0F221179
 - Mantido o processamento incremental do observador DOM para evitar travamentos da interface, com áreas de edição protegidas por seletores específicos e observação de conteúdo em Shadow DOM/iframes acessíveis.
 - Confirmada a compatibilidade estrutural do patch com o `app.asar` local Antigravity 2.24.0. O bundle de interface usado pelo projeto permanece baseado na compilação 2.23.0; as novas extensões e textos dinâmicos são localizados pela camada DOM.
 
-### Traduções adicionais da interface — Antigravity 2.23.0 — 14/10/2026
+### Traduções adicionais da interface — Antigravity 2.23.0
 - Adicionadas “Hide Whitespace Changes”, “Good Response” e “Bad Response” ao catálogo PT-BR.
 - Acrescentada a forma compacta “6h ago” com tradução por horas variáveis e suporte a reticências tipográficas em “Show N more…”. A regra existente para “+ N more lines” foi confirmada com o valor da captura.
 - Refinada a proteção de editores: removida a exclusão ampla por qualquer classe que contenha `editor`, que podia pular rótulos da interface de diff. A proteção continua usando seletores conhecidos para Monaco, CodeMirror, ProseMirror, Tiptap, Lexical e Slate.
 
-### Interface responsiva após a tradução — Antigravity 2.23.0 — 14/10/2026
+### Interface responsiva após a tradução — Antigravity 2.23.0
 - Substituída a varredura síncrona e recursiva de todo o `document.body` por uma fila incremental processada em quadros de animação, limitada a 250 nós ou aproximadamente 6 ms por quadro.
 - Mantido o acompanhamento de conteúdo dinâmico e atributos. Editores e áreas de código continuam excluídos da tradução.
 - Validado com 1.000 nós em uma simulação, com tradução distribuída por quadros, sem alterações no Monaco e com novos textos dinâmicos traduzidos. O pré-teste e a recompilação da instalação 2.23.0 também passaram.
 
-### Organização visual do crédito — Antigravity 2.23.0 — 13/10/2026
+### Organização visual do crédito — Antigravity 2.23.0
 - O crédito “Tradução PT-BR: Emerson Teles” agora fica dentro do mesmo cartão da versão do aplicativo, abaixo do número, com separador e fundo cinza translúcido; o texto turquesa foi preservado.
 
 # Histórico de Alterações
 
-### Teste confirmado — Antigravity 2.23.0 — 14/10/2026
+### Teste confirmado — Antigravity 2.23.0
 - O usuário confirmou que testou a versão com o crédito dentro do cartão da versão e que o Antigravity está funcionando.
 
-### Correções de interface e crédito — Antigravity 2.23.0 — 13/10/2026
+### Correções de interface e crédito — Antigravity 2.23.0
 - Corrigido o tratamento de textos dinâmicos e atributos do DOM; adicionadas regras por prefixo para descrições de cartões truncadas, que não correspondiam às chaves completas do dicionário. A auditoria de 834 candidatos de rótulos e descrições terminou com zero itens sem mapeamento.
 - Traduzidos o prompt sugerido de `/automation`, o diálogo de criação de automação, os textos do WSL e o estado de disponibilidade do Gemini 4 Argon para assinantes Ultra.
 - Recolocado “Tradução PT-BR: Emerson Teles” abaixo da versão do aplicativo em Configurações, com cor turquesa `#00adb5`.
 - Preservado o identificador funcional `/automation`; somente o texto sugerido ao usuário foi localizado.
 
-### Tradução do seletor e da busca — Antigravity 2.23.0 — 13/10/2026
+### Tradução do seletor e da busca — Antigravity 2.23.0
 - Traduzidos diretamente no frontend os rótulos “Request Review” → “Solicitar revisão” e “Default” → “Padrão”, que não eram substituídos pelo dicionário DOM do seletor.
 - Traduzido o placeholder de busca para “Pesquisar abas, arquivos, plugins, subagentes, artefatos e tarefas...” e o nome acessível do campo.
 - 4 strings aplicadas/validadas nesta revisão; modos e descrições, incluindo Turbo, preservados. O pré-teste exige os rótulos PT-BR e o placeholder sem relaxar a validação estrutural do seletor.
 
-### Correção do Turbo e atualização do bundle — Antigravity 2.23.0 — 13/10/2026
+### Correção do Turbo e atualização do bundle — Antigravity 2.23.0
 - Atualizado `web-bundle/main.js` com a interface exata 2.23.0 obtida do cache do Antigravity instalado. O seletor atual (`CM`) e a lista de modos visíveis (`R1a`) são preservados, incluindo Request Review, Default, Vetted, Auto e Turbo.
 - Adaptado o pré-teste para validar a tabela atual, o identificador `AgentPermissionPreset.TURBO` e a presença explícita do Turbo na lista visível. A instalação é recusada se qualquer parte não corresponder.
 - Incorporada a folha de estilos atual da interface 2.23.0.
 - Acrescentadas 4 traduções do seletor: “Vetted (Preview)”, sua descrição, “Auto (Preview)” e sua descrição. O rótulo Turbo e a descrição já existentes permanecem traduzidos.
 - `node --check` aprovado e instalação completa do patch aprovada em uma cópia temporária do `app.asar` 2.23.0; a instalação real permaneceu intacta.
 
-### Padronização do console e compatibilidade Turbo — 13/10/2026
+### Padronização do console e compatibilidade Turbo
 - Lançadores CMD configuram UTF-8 e os scripts PowerShell usam BOM UTF-8 para preservar acentos e cedilhas no Windows PowerShell.
 - O teste inicial detectava corretamente que o bundle era antigo e bloqueava a instalação. A entrada acima registra a atualização do bundle e a correção que removeu esse bloqueio sem perder o seletor Turbo.
 
 ## [Em desenvolvimento]
 
-### Correção da busca de instalações — 13/10/2026
+### Correção da busca de instalações
 - Instalador e restaurador validam primeiro caminhos do processo, registro e locais conhecidos; só quando nenhum candidato válido contém Antigravity.exe e `resources\app.asar` iniciam a busca profunda em unidades fixas e removíveis. A busca ignora pastas raiz do sistema e junctions, deduplica caminhos, mantém instalações distintas selecionáveis e não usa a barra sobreposta do PowerShell. Mantenha `Find-Installations.ps1` ao lado dos scripts.
 - A busca mostra a unidade atual, o número de pastas verificadas e as candidatas encontradas; não segue junctions/reparse points para evitar ciclos. Por cobrir todo o volume, pode levar mais tempo em discos grandes ou externos.
 - Esta correção altera apenas a localização: 0 novas strings de interface foram adicionadas nesta etapa.
 - A mensagem “já está original” continua sendo exibida após a busca; agora a etapa mostra progresso durante a localização.
 
-### Busca em camadas sem barra sobreposta — 13/10/2026
+### Busca em camadas sem barra sobreposta
 - O instalador e o restaurador validam primeiro caminhos obtidos do processo, registro e locais conhecidos. Só se nenhum contiver `Antigravity.exe` e `resources\app.asar` fazem busca profunda em unidades fixas/removíveis.
 - A busca profunda ignora pastas de sistema na raiz e junctions, valida o executável junto com `resources\app.asar`, deduplica caminhos e mantém instalações distintas selecionáveis. O progresso aparece no título da janela; a barra `Write-Progress` foi removida.
 - Esta melhoria altera a busca, não a interface: 0 novas strings.
 
 
-### Correção do seletor de instalação — 13/10/2026
+### Correção do seletor de instalação
 - Corrigida a deduplicação de instalações encontradas por fontes diferentes (processo, registro, locais conhecidos e raiz das unidades). O instalador e o restaurador agora normalizam e comparam caminhos sem diferenciar maiúsculas de minúsculas, evitando mostrar duas vezes o mesmo diretório.
 - Ampliada a busca automática para localizar `Antigravity.exe` recursivamente em todas as unidades montadas, inclusive discos externos e pastas com nomes personalizados; cada resultado precisa conter também `resources\app.asar`.
 
-### Falha segura do instalador — 13/10/2026
+### Falha segura do instalador
 - O pré-teste também valida `dist/languageServer.js` e o ponto de injeção usado pelo patch dinâmico. Se a compilação tiver uma estrutura diferente, o instalador para antes de fechar o app, alterar o Fuse ou criar backups; não tenta substituir o patch por um ASAR estático antigo.
 - Se uma falha inesperada ocorrer depois do pré-teste, o instalador tenta restaurar o executável, o `app.asar` e o `web-bundle` a partir dos backups da versão antes de encerrar.
 - Nenhuma string da interface foi adicionada nesta correção; versões ainda não compatíveis podem continuar exibindo uma mensagem de erro, mas a incompatibilidade deve ser detectada antes de qualquer alteração.
 
-### Acentuação dos scripts — 13/10/2026
+### Acentuação dos scripts
 - Corrigidos 3 textos de terminal do instalador/restaurador, incluindo “possível”, “há” e “cópia”. Nenhuma string da interface do Antigravity foi adicionada ou alterada.
 
 ### Antigravity 2.23.0 — interface e investigação do modo Turbo
@@ -336,7 +362,7 @@ SHA-256: E5CEA1A54B2DBF66A415D7D997A72250780C8F9D6BBB69968ABF3D5A0F221179
 - Adicionado o script `tools/patch-plugin-empty-state.cjs` para aplicar essa tradução ao bundle de forma segura e repetível.
 - O instalador agora compara o hash do `main.js` instalado com o pacote atual e atualiza o bundle quando há novas traduções, mesmo se o núcleo já estiver em PT-BR.
 
-## [1.2.0] - 2026-10-06
+## Antigravity PT-BR v1.2.0 — v2.x
 
 ### Traduções PT-BR
 - Traduzidas 34 descrições de cartões do catálogo MCP: Splunk, Wiz, Neon, Google Cloud Organization Policy, Google Cloud API Keys, Personalized Service Health, Google Cloud Unified Maintenance, Neo4j, mabl, Miro, Parallel Search, Grafana Cloud, Exa, CrowdStrike Falcon, Vercel, FactSet AI-Ready Data, Relativity, Daloopa, Finnhub, S&P Global, LSEG, Harvey, Guidepoint, Fiscal.ai, DocuSign, LegalZoom, NetDocuments, iManage, Salesforce, Courtroom5, Opsera AI Agents, Forge, Endor Labs e Canva.
@@ -348,7 +374,7 @@ SHA-256: E5CEA1A54B2DBF66A415D7D997A72250780C8F9D6BBB69968ABF3D5A0F221179
 - Traduzidos 4 padrões de erro/configuração: falha ao alternar servidor, falha ao excluir servidor, falha ao ler o arquivo MCP e caminho do arquivo de configuração indisponível.
 - A mensagem de falha ao alternar mantém o detalhe variável retornado pelo servidor para ajudar no diagnóstico.
 
-## [1.1.1] - 2026-10-06
+## Antigravity PT-BR v1.1.1 — v2.x
 
 ### Traduções PT-BR
 - Traduzidas as mensagens e os estados de erro dos servidores MCP do Google Cloud, incluindo ausência de credenciais ADC, variáveis de endpoint e servidor ausente na configuração.
@@ -356,7 +382,7 @@ SHA-256: E5CEA1A54B2DBF66A415D7D997A72250780C8F9D6BBB69968ABF3D5A0F221179
 - Acrescentadas traduções para descrições das habilidades BigQuery exibidas nos prints: BigFrames, Data Transfer Service, grafos e atribuição de recursos.
 - Traduzidas as descrições das habilidades de planilhas (xlsx) e criação de habilidades exibidas na interface.
 
-## [1.1.0] - 2026-10-05
+## Antigravity PT-BR v1.1.0 — v2.x
 
 ### Interface Web
 - O usuário confirmou que as correções e traduções desta atualização estão funcionando no Antigravity.
@@ -366,9 +392,9 @@ SHA-256: E5CEA1A54B2DBF66A415D7D997A72250780C8F9D6BBB69968ABF3D5A0F221179
 - Mantidos sem alteração os identificadores técnicos de habilidades, ferramentas e comandos para assegurar o funcionamento dos complementos.
 - Auditoria estática do `web-bundle/main.js` concluída com sucesso.
 
-## [1.0.0] - 2026-10-03
+## Antigravity PT-BR v1.0.0 — v2.x
 
 ### Lançamento Inicial
-- Tradução completa e profunda do núcleo Electron e da interface gráfica web do Google Antigravity para Português do Brasil (PT-BR).
+- Tradução completa e profunda do núcleo Electron e da interface gráfica web do Antigravity para Português do Brasil (PT-BR).
 - Patcher dinâmico com backup modular por versão.
 - Scripts de instalação e restauração em um clique (`Instalar-Traducao.bat` e `Restaurar-Original.bat`).

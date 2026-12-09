@@ -46,6 +46,7 @@ const replacements = [
   ['              Upload\n', '              Enviar\n'],
   ['-- No structure files in this conversation --', '-- Não há arquivos de estrutura nesta conversa --'],
   ['-- Select a file --', '-- Selecione um arquivo --'],
+  ['`${this.components[t]?"Showing":"Hiding"} ${e.label}\\u2026`', '`${this.components[t]?"Mostrando":"Ocultando"} ${e.label}\\u2026`'],
 ];
 
 for (const [from, to] of replacements) {

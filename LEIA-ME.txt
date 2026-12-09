@@ -1,21 +1,22 @@
 ================================================================================
-        PACOTE DE TRADUÇÃO GOOGLE ANTIGRAVITY — PT-BR 🇧🇷
+        PACOTE DE TRADUÇÃO ANTIGRAVITY — PT-BR 🇧🇷
 ================================================================================
   Autor / Personalização: Emerson Teles
-  Versão do Pacote:       v1.8.0 (26/11/2026)
-  Compatibilidade:        Google Antigravity v2.35.1 / v2.35.2 (Windows x64)
+  Versão do Pacote:       v1.9.0
+  Compatibilidade:        Antigravity v2.39.0 (Windows x64)
   Idioma:                 Português do Brasil (pt-BR)
 
 --------------------------------------------------------------------------------
   1. O QUE ESTE PACOTE FAZ
 --------------------------------------------------------------------------------
-  Traduz a interface completa do Google Antigravity para Português do Brasil,
+  Traduz a interface completa do Antigravity para Português do Brasil,
   incluindo:
   • Tela inicial, barra lateral, menus nativos e bandeja do sistema (Tray)
   • Painel de chat, agentes, modelos, permissões, atalhos e configurações
+  • Customizações, automações e menções dinâmicas (@drive:)
   • Paleta de comandos (Ctrl+Shift+P / Ctrl+K / Ctrl+P / Ctrl+Shift+K)
-  • Painéis laterais: Android Device Hub, Compose Preview e Visualizador
-    Biomolecular (Mol*)
+  • Painéis laterais: Swarm Board, Android Device Hub, Compose Preview e
+    Visualizador Biomolecular (Mol*)
   • Mensagens de integração WSL (dist/wsl.js e dist/main.js)
 
   O pacote inclui Node.js portátil em runtime\ e funciona offline a partir de
@@ -46,6 +47,7 @@
   • biomolecular-sidecar/         -> Traduções do Visualizador Biomolecular.
   • sync-biomolecular-sidecar.ps1 -> Sincronizador do sidecar biomolecular.
   • sync-android-sidecars.ps1     -> Sincronizador dos painéis Android.
+  • sync-swarm-sidecar.ps1        -> Sincronizador do painel Swarm Board.
   • CHANGELOG.md                  -> Histórico completo de versões e correções.
   • LEIA-ME.txt                   -> Este guia rápido.
 

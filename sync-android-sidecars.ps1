@@ -156,13 +156,55 @@ var _ptAndDict = {
   "Large Desktop": "Desktop grande",
   "Foldable 1 1": "Dobrável 1:1",
   "Foldable 4 3": "Dobrável 4:3",
-  "Resizable Experimental": "Redimensionável experimental"
+  "Resizable Experimental": "Redimensionável experimental",
+  "Back to the conversation": "Voltar para a conversa",
+  "Pop out": "Destacar",
+  "Open in the side panel": "Abrir no painel lateral",
+  "Full screen": "Tela cheia",
+  "The view was closed": "A visualização foi fechada",
+  "Unknown error": "Erro desconhecido",
+  "Missing USB permissions": "Permissões USB ausentes",
+  "Connecting": "Conectando",
+  "Authorizing": "Autorizando",
+  "In recovery mode": "Em modo de recuperação",
+  "In rescue mode": "Em modo de resgate",
+  "In sideload mode": "Em modo sideload",
+  "In bootloader": "No bootloader",
+  "Starting": "Iniciando",
+  "Starting...": "Iniciando...",
+  "Starting…": "Iniciando…",
+  "Stopping": "Parando",
+  "Stopping...": "Parando...",
+  "Stopping…": "Parando…",
+  "Deleting": "Excluindo",
+  "Deleting...": "Excluindo...",
+  "Deleting…": "Excluindo…",
+  "Creating": "Criando",
+  "Creating...": "Criando...",
+  "Creating…": "Criando…",
+  "Not running": "Não está em execução",
+  "Unavailable": "Indisponível",
+  "Closed": "Fechado",
+  "Dual Display Mode": "Modo de tela dupla",
+  "Rear Dual Mode": "Modo duplo traseiro",
+  "Flipped": "Invertido",
+  "Half-Open": "Semiaberto",
+  "Rear Display Mode": "Modo de tela traseira",
+  "The device was unplugged, or its emulator stopped.": "O dispositivo foi desconectado ou o emulador foi parado.",
+  "Pick another device, or go back to the device list.": "Escolha outro dispositivo ou volte para a lista de dispositivos.",
+  "Open these files to see what is on the screen.": "Abra estes arquivos para ver o que está na tela.",
+  "The browser refused to copy": "O navegador recusou a cópia",
+  "Superseded by a newer connect request": "Substituído por uma solicitação de conexão mais recente",
+  "Mirroring failed": "Falha no espelhamento",
+  "Wrap lines": "Quebrar linhas"
 };
 '@
 
     $prevDict = @'
 var _ptAndDict = {
   "No preview yet": "Nenhuma prévia ainda",
+  "Show HomeScreenPreview in the Android Compose Preview": "Mostrar HomeScreenPreview no Android Compose Preview",
+  "\u201cShow HomeScreenPreview in the Android Compose Preview\u201d": "\u201cMostrar HomeScreenPreview no Android Compose Preview\u201d",
   "Compose Preview": "Compose Preview",
   "Settings": "Configurações",
   "Reset": "Redefinir",
@@ -228,6 +270,15 @@ function _trAnd(s) {
   }
   if (/^(\d+)\s+devices?$/i.test(t)) return t.replace(/^(\d+)\s+devices?$/i, function(_, n){ return n + (n === "1" ? " dispositivo" : " dispositivos"); });
   if (/^Connecting to\s+(.+?)(\u2026|\.\.\.)?$/i.test(t)) return t.replace(/^Connecting to\s+(.+?)(\u2026|\.\.\.)?$/i, "Conectando a $1…");
+  if (/^(Downloading|Unzipping|Installing|Creating)\s+(emulator|system image|AVD|device|SDK|platform-tools|build-tools|[^.]+?)(\u2026|\.\.\.)?(?:\s+(.*))?$/i.test(t)) {
+    return t.replace(/^(Downloading|Unzipping|Installing|Creating)\s+(emulator|system image|AVD|device|SDK|platform-tools|build-tools|[^.]+?)(\u2026|\.\.\.)?(?:\s+(.*))?$/i, function(_, act, what, dots, rest) {
+      var aMap = { downloading: "Baixando", unzipping: "Descompactando", installing: "Instalando", creating: "Criando" };
+      var wMap = { emulator: "emulador", "system image": "imagem do sistema", device: "dispositivo" };
+      var aPt = aMap[act.toLowerCase()] || act;
+      var wPt = wMap[what.toLowerCase()] || what;
+      return aPt + " " + wPt + (dots || "") + (rest ? " " + rest : "");
+    });
+  }
   if (/^(.+?)\s+disconnected$/i.test(t)) return t.replace(/^(.+?)\s+disconnected$/i, "$1 desconectado");
   if (/^Couldn't connect to\s+(.+)$/i.test(t)) return t.replace(/^Couldn't connect to\s+(.+)$/i, "Não foi possível conectar a $1");
   if (/^Lost connection to\s+(.+)$/i.test(t)) return t.replace(/^Lost connection to\s+(.+)$/i, "Conexão perdida com $1");

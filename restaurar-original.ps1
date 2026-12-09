@@ -464,6 +464,15 @@ if (Test-Path -LiteralPath $androidSidecarHelper -PathType Leaf) {
         Write-Host "[!] Aviso ao restaurar painéis Android: $($_.Exception.Message)" -ForegroundColor Yellow
     }
 }
+$swarmSidecarHelper = Join-Path $PSScriptRoot "sync-swarm-sidecar.ps1"
+if (Test-Path -LiteralPath $swarmSidecarHelper -PathType Leaf) {
+    try {
+        $swarmRestored = & $swarmSidecarHelper -Mode Restore -AntigravityInstallDir $agyDir
+        if ($swarmRestored -contains $true) { $restoreChanged = $true }
+    } catch {
+        Write-Host "[!] Aviso ao restaurar painel Swarm: $($_.Exception.Message)" -ForegroundColor Yellow
+    }
+}
 # 4.1 Limpar cache de bytecode para restaurar a interface original sem resíduos
 $roamingAgy = Join-Path $env:APPDATA "Antigravity"
 $cachesToClean = @("Cache", "Code Cache", "GPUCache", "DawnGraphiteCache", "DawnWebGPUCache")
