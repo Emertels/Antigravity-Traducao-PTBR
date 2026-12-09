@@ -20,7 +20,7 @@
 ### Tela de Boas-Vindas, Onboarding & Swarm
 - Adicionada tradução para **`Welcome to Antigravity!`** $\rightarrow$ *"Bem-vindo ao Antigravity!"*.
 - Adicionada tradução para **`Summarizing call...`** $\rightarrow$ *"Resumindo chamada..."*.
-- **Painel de Swarm (`sync-swarm-sidecar.ps1`):** Adicionada tradução direta do sidecar `swarm_board` (`index.html` e `app.js`, mantendo backup e restauração limpa), traduzindo *"Nenhum swarm nesta conversa"*, *"Aguardando por um swarm"*, *"Swarms iniciados nesta conversa aparecem aqui automaticamente, com seu quadro, membros e grafo de @menções. Inicie um com `/swarm`."*, abas (*Visão geral*, *Quadro*, *Membros*, *Grafo*, *Bruto*) e controles de replay, mantendo o termo técnico **Swarm**.
+- **Painel de Swarm (`sync-swarm-sidecar.ps1`):** Adicionada tradução direta do sidecar `swarm_board` (`index.html` e `app.js`, mantendo backup e restauração limpa), traduzindo *"Nenhum swarm nesta conversa"*, *"Aguardando por um swarm"*, *"Swarms iniciados nesta conversa aparecem aqui automaticamente, com seu quadro, membros e grafo de menções. Inicie um com `/swarm`."*, abas (*Visão geral*, *Quadro*, *Membros*, *Grafo*, *Bruto*) e controles de replay, mantendo o termo técnico **Swarm**.
 - **Auditoria de Interface (`scan-untranslated.cjs`):** Varredura completa de 857 candidatos de rótulo/descrição em `web-bundle/main.js` confirmou cobertura total em português (74 literais já traduzidos diretamente no código).
 - Adicionadas as variantes com apóstrofo reto (`'`) e corrigida a tradução direta em JSX dos textos com nós de texto separados no modal *"Mais uma coisa antes de começar..."* (*"Otimizado para você"*, *"Você está no controle"* — *"Os agentes do Antigravity são poderosos..."* — e *"Mantenha-se atualizado"*).
 
