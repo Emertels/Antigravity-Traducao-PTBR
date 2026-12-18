@@ -46,7 +46,6 @@ Pacote portátil de tradução e localização completa do **Antigravity** para 
 7. [Diretórios no Computador](#-diretórios-no-computador)
 8. [Padrão de Terminologia Oficial](#-padrão-de-terminologia-oficial)
 9. [Histórico de Versões](#-histórico-de-versões)
-10. [Licença](#-licença)
 11. [Sobre o Autor](#-sobre-o-autor)
 
 ---
@@ -168,13 +167,6 @@ Para acompanhar todas as novidades, versões compatíveis e correções detalhad
 
 ---
 
-## 📄 Licença
-
-Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para mais informações.
-
-*Antigravity é um produto desenvolvido pela Google LLC. Este pacote de tradução é um projeto comunitário independente sem vínculo oficial.*
-
----
 
 ## 👨‍💻 Sobre o Autor
 
