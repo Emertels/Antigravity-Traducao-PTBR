@@ -140,16 +140,19 @@ function Test-TrustedRecoveryCopy($target) {
 }
 
 if ($Mode -eq 'Preflight') {
+    $compatibleCount = 0
     foreach ($target in $targets) {
         $backupRoot = Join-Path $AntigravityInstallDir (Join-Path '_backups\biomolecular-sidecar' (Join-Path $target.BackupKey $target.Version))
         $backupPresent = @($files | Where-Object { Test-Path -LiteralPath (Join-Path $backupRoot $_) -PathType Leaf }).Count
         if ($Mode -eq 'Preflight' -and $backupPresent -gt 0 -and $backupPresent -ne $files.Count) {
             throw "O backup do sidecar está incompleto; pré-teste interrompido sem alterações: $backupRoot"
         }
+        $targetCompatible = $true
         foreach ($relativeFile in $files) {
             $livePath = Join-Path $target.Root $relativeFile
             if (-not (Test-Path -LiteralPath $livePath -PathType Leaf)) {
-                throw "Arquivo esperado não encontrado no visualizador biomolecular: $($target.Root)\$relativeFile"
+                $targetCompatible = $false
+                break
             }
             $currentHash = (Get-FileHash -LiteralPath $livePath -Algorithm SHA256).Hash
             $transRoot = Get-TargetTranslatedRoot $target
@@ -162,12 +165,15 @@ if ($Mode -eq 'Preflight') {
                 $packageOriginalHash = (Get-FileHash -LiteralPath (Join-Path $origRoot $relativeFile) -Algorithm SHA256).Hash
                 if (-not (Test-TrustedRecoveryCopy $target) -or
                     (Get-FileHash -LiteralPath $recoveryPath -Algorithm SHA256).Hash -ne $packageOriginalHash) {
-                    throw "O sidecar biomolecular foi alterado ou atualizado; pré-teste interrompido para evitar sobrescrever arquivos diferentes: $livePath"
+                    Write-Host "[i] Sidecar biomolecular $($target.Label) $($target.Version) possui estrutura diferente do pacote estático; será tratado pelo patcher dinâmico." -ForegroundColor Yellow
+                    $targetCompatible = $false
+                    break
                 }
             }
         }
+        if ($targetCompatible) { $compatibleCount++ }
     }
-    Write-Host "[OK] Pacote biomolecular 1.3.0/1.3.1 compatível com $($targets.Count) instalação(ões) encontrada(s)." -ForegroundColor Green
+    Write-Host "[OK] Pré-teste do pacote biomolecular concluído ($compatibleCount de $($targets.Count) compatível(eis) com pacote estático; demais via patcher dinâmico)." -ForegroundColor Green
     return $true
 }
 
@@ -182,6 +188,22 @@ foreach ($target in $targets) {
         $backupAny = @($files | Where-Object { Test-Path -LiteralPath (Join-Path $backupRoot $_) -PathType Leaf }).Count -gt 0
         if ($backupAny -and -not $backupComplete) {
             throw "O backup do sidecar está incompleto; nenhum arquivo foi alterado: $backupRoot"
+        }
+        $skipStatic = $false
+        foreach ($relativeFile in $files) {
+            $livePath = Join-Path $target.Root $relativeFile
+            if (-not (Test-Path -LiteralPath $livePath -PathType Leaf)) { $skipStatic = $true; break }
+            $currentHash = (Get-FileHash -LiteralPath $livePath -Algorithm SHA256).Hash
+            $translatedHash = (Get-FileHash -LiteralPath (Join-Path $transRoot $relativeFile) -Algorithm SHA256).Hash
+            $originalSource = if ($backupComplete) { Join-Path $backupRoot $relativeFile } else { Join-Path $origRoot $relativeFile }
+            $originalHash = (Get-FileHash -LiteralPath $originalSource -Algorithm SHA256).Hash
+            if ($currentHash -ne $translatedHash -and $currentHash -ne $originalHash -and -not $backupComplete) {
+                $skipStatic = $true; break
+            }
+        }
+        if ($skipStatic) {
+            Write-Host "[i] Pulando pacote estático para $($target.Label) $($target.Version); será atualizado pelo patcher dinâmico." -ForegroundColor Yellow
+            continue
         }
         $needsNormalization = $false
         if (-not $backupComplete) {

@@ -2,8 +2,8 @@
         PACOTE DE TRADUÇÃO ANTIGRAVITY — PT-BR 🇧🇷
 ================================================================================
   Autor / Personalização: Emerson Teles
-  Versão do Pacote:       v1.9.0
-  Compatibilidade:        Antigravity v2.39.0 (Windows x64)
+  Versão do Pacote:       v1.10.0
+  Compatibilidade:        Antigravity v2.41.1 (Windows x64)
   Idioma:                 Português do Brasil (pt-BR)
 
 --------------------------------------------------------------------------------

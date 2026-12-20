@@ -34,9 +34,9 @@ if (translationCreditMarkers.length !== 1 || !sourceMainText.includes('color:"#0
 }
 const targetInjectionPoint = "'--enable_sidecars',";
 const turboPreservationChecks = [
-    ['rótulo PT-BR de Request Review', /(?:request_review:\{label:"Solicitar revisão",description:"Every command requires approval\."|return"Solicitar revisão";switch\(a\)\{case "default":return"Padrão")/],
-    ['rótulo PT-BR de Default', /(?:"default":\{label:"Padrão",description:"Ask before sensitive operations\."|case "default":return"Padrão")/],
-    ['campo de busca PT-BR', /(?:placeholder:w\?"Pesquisar abas, arquivos, extensões, subagentes, artefatos e comandos\.\.\.":\"Pesquisar abas, arquivos, extensões, artefatos e comandos\.\.\."|placeholder:c\?"Pesquisar conversas, comandos e código\.\.\.":\"Selecionar categoria para pesquisar\.\.\.")/],
+    ['rótulo PT-BR de Request Review', /(?:request_review:\{label:"Solicitar revisão",description:"Every command requires approval\."|return"Solicitar revisão";switch\(a\)\{case "default":return"Padrão"|"Request Review": "Solicitar revisão")/],
+    ['rótulo PT-BR de Default', /(?:"default":\{label:"Padrão",description:"Ask before sensitive operations\."|case "default":return"Padrão"|"Default": "Padrão")/],
+    ['campo de busca PT-BR', /(?:placeholder:w\?"Pesquisar abas, arquivos, extensões, subagentes, artefatos e comandos\.\.\.":\"Pesquisar abas, arquivos, extensões, artefatos e comandos\.\.\."|placeholder:c\?"Pesquisar conversas, comandos e código\.\.\.":\"Selecionar categoria para pesquisar\.\.\."|"Search conversations, commands, and code\.\.\.": "Pesquisar conversas, comandos e código\.\.\.")/],
     ['tradução do rótulo Turbo', '"Turbo": "Turbo"'],
     ['tradução da descrição do perfil Turbo', '"Run all commands without restrictions.": "Executar todos os comandos sem restrições."'],
     ['perfil Turbo na estrutura atual', /(?:turbo:\{label:"Turbo",description:"Run all commands without restrictions\.",\s*prefValues:\{|turbo:\{prefValues:\{)/],
@@ -158,9 +158,9 @@ function getTurboUiCompatibilityIssues(version, bundleText) {
     const end = visiblePresets ? visiblePresets.index : -1;
     const presetTable = start >= 0 && end > start ? bundleText.slice(start, end) : "";
     const required = [
-        ['perfil Request Review com rótulo PT-BR e descrição atual', /(?:request_review:\{label:"Solicitar revisão",description:"Every command requires approval\."|return"Solicitar revisão";switch\(a\)\{case "default":return"Padrão")/],
-        ['perfil Default com rótulo PT-BR e descrição atual', /(?:"default":\{label:"Padrão",description:"Ask before sensitive operations\."|case "default":return"Padrão")/],
-        ['perfil Turbo e sua descrição atual', /(?:turbo:\{label:"Turbo",description:"Run all commands without restrictions\."|case "turbo":return"Turbo")/],
+        ['perfil Request Review com rótulo PT-BR e descrição atual', /(?:request_review:\{label:"Solicitar revisão",description:"Every command requires approval\."|return"Solicitar revisão";switch\(a\)\{case "default":return"Padrão"|case "default":return chrome\.i18n\.getMessage\()/],
+        ['perfil Default com rótulo PT-BR e descrição atual', /(?:"default":\{label:"Padrão",description:"Ask before sensitive operations\."|case "default":return"Padrão"|case "default":return chrome\.i18n\.getMessage\()/],
+        ['perfil Turbo e sua descrição atual', /(?:turbo:\{label:"Turbo",description:"Run all commands without restrictions\."|case "turbo":return"Turbo"|case "turbo":return chrome\.i18n\.getMessage\()/],
         ['identificador atual do perfil Turbo', /AgentPermissionPreset\.TURBO/]
     ];
     const issues = required.filter(([, marker]) => marker instanceof RegExp ? !marker.test(presetTable) : !presetTable.includes(marker)).map(([label]) => label);
@@ -168,7 +168,8 @@ function getTurboUiCompatibilityIssues(version, bundleText) {
         issues.push('Turbo habilitado na lista de perfis visíveis');
     }
     const hasSearchPlaceholder = bundleText.includes('placeholder:w?"Pesquisar abas, arquivos, extensões, subagentes, artefatos e comandos...":"Pesquisar abas, arquivos, extensões, artefatos e comandos..."') ||
-        bundleText.includes('placeholder:c?"Pesquisar conversas, comandos e código...":"Selecionar categoria para pesquisar..."');
+        bundleText.includes('placeholder:c?"Pesquisar conversas, comandos e código...":"Selecionar categoria para pesquisar..."') ||
+        bundleText.includes('"Search conversations, commands, and code...": "Pesquisar conversas, comandos e código..."');
     if (!hasSearchPlaceholder) {
         issues.push('placeholder de busca traduzido');
     }

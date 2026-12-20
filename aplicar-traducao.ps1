@@ -677,6 +677,14 @@ if (Test-Path -LiteralPath $swarmSidecarHelper -PathType Leaf) {
         Write-Host "[!] Aviso ao sincronizar painel Swarm: $($_.Exception.Message)" -ForegroundColor Yellow
     }
 }
+$sciSidecarHelper = Join-Path $scriptDir "patch-scientific-sidecars.cjs"
+if (Test-Path -LiteralPath $sciSidecarHelper -PathType Leaf) {
+    try {
+        & $nodePath $sciSidecarHelper install $agyDir
+    } catch {
+        Write-Host "[!] Aviso ao sincronizar painéis científicos: $($_.Exception.Message)" -ForegroundColor Yellow
+    }
+}
 # 6.1 Limpar os caches após cada execução para carregar traduções atualizadas,
 # inclusive quando o patch principal e o sidecar já estavam instalados.
 $roamingAgy = Join-Path $env:APPDATA "Antigravity"

@@ -473,6 +473,14 @@ if (Test-Path -LiteralPath $swarmSidecarHelper -PathType Leaf) {
         Write-Host "[!] Aviso ao restaurar painel Swarm: $($_.Exception.Message)" -ForegroundColor Yellow
     }
 }
+$sciSidecarHelper = Join-Path $PSScriptRoot "patch-scientific-sidecars.cjs"
+if (Test-Path -LiteralPath $sciSidecarHelper -PathType Leaf) {
+    try {
+        node $sciSidecarHelper restore $agyDir
+    } catch {
+        Write-Host "[!] Aviso ao restaurar painéis científicos: $($_.Exception.Message)" -ForegroundColor Yellow
+    }
+}
 # 4.1 Limpar cache de bytecode para restaurar a interface original sem resíduos
 $roamingAgy = Join-Path $env:APPDATA "Antigravity"
 $cachesToClean = @("Cache", "Code Cache", "GPUCache", "DawnGraphiteCache", "DawnWebGPUCache")
