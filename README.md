@@ -5,6 +5,14 @@
 [![Licença](https://img.shields.io/badge/Licen%C3%A7a-MIT-purple?style=for-the-badge)](LICENSE)
 [![Plataforma](https://img.shields.io/badge/Plataforma-Windows%20x64-0078D6?style=for-the-badge)](https://github.com/Emertels/Antigravity-Traducao-PTBR/releases)
 
+> [!IMPORTANT]
+> ### 🎄 Aviso Importante: Suporte Nativo a 30 Idiomas!
+> **O Google Antigravity agora conta com suporte oficial e nativo a 30 idiomas (lançado no Natal de 2026), incluindo Português do Brasil (`pt-BR`).**
+>
+> **Não é mais necessário instalar este pacote de tradução.** Basta atualizar o seu Antigravity para a versão mais recente e selecionar o idioma desejado diretamente nas configurações oficiais do aplicativo.
+>
+> Este repositório permanece disponível apenas como arquivo histórico para versões anteriores. Obrigado a todos que usaram e apoiaram o projeto!
+
 Pacote portátil de tradução e localização completa do **Antigravity** para **Português do Brasil (`pt-BR`)**, desenvolvido por **Emerson Teles**. A localização abrange todo o núcleo Electron (`app.asar`), a interface gráfica web (`web-bundle`), diálogos de permissão, Paleta de Comandos (`Ctrl+Shift+P`), Customizações, Automações, menus nativos do Windows, bandeja do sistema e os painéis laterais integrados (**Swarm Board**, **Android Device Hub**, **Compose Preview** e **Visualizador Biomolecular Mol\***).
 
 ---
