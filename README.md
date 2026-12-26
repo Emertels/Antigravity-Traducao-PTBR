@@ -7,7 +7,7 @@
 
 > [!IMPORTANT]
 > ### 🎄 Aviso Importante: Suporte Nativo a 30 Idiomas!
-> **O Google Antigravity agora conta com suporte oficial e nativo a 30 idiomas (lançado no Natal de 2026), incluindo Português do Brasil (`pt-BR`).**
+> **O Antigravity agora conta com suporte oficial e nativo a 30 idiomas (lançado no Natal de 2026), incluindo Português do Brasil (`pt-BR`).**
 >
 > **Não é mais necessário instalar este pacote de tradução.** Basta atualizar o seu Antigravity para a versão mais recente e selecionar o idioma desejado diretamente nas configurações oficiais do aplicativo.
 >
